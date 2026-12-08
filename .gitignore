@@ -3,6 +3,8 @@ tracker
 peer1/peer
 peer2/peer
 peer3/peer
+peer4/peer
+peer5/peer
 *.o
 # runtime data
 torrents/
