@@ -1,16 +1,13 @@
 # compiled programs (spec: no compiled files in submission)
 tracker
-peer1/peer
-peer2/peer
-peer3/peer
-peer4/peer
-peer5/peer
+peer*/peer
 *.o
 # runtime data
 torrents/
 peer*/shared/
 peer*/cache/
 logs/
+demo_files/
 # misc
 .DS_Store
 *.pdf
